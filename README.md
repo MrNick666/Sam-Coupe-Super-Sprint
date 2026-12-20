@@ -8,7 +8,7 @@ Z80 assembly, with all-new Mode 4 graphics.
 - 8 tracks, looping round with more hazards each time
 - 1 to 3 players at once against the computer (4 cars), keyboard or joysticks, redefinable keys
 - Spanners to collect and spend on top speed, acceleration, traction or score
-- Oil, mud and water patches, cones, gates and shortcuts, the track 2 jump, the track 7 tornado
+- Tornadoes, oil, mud and water patches, cones, gates and shortcuts, the track 2 jump, the track 7 tornado
 - Crashes, explosions and the recovery helicopter
 - Computer drivers with their own racing lines; they take shortcuts, steer round other cars, keep up with your upgrades and catch up when behind
 - Winner's Circle, upgrade shop, game over pit board, high score table
